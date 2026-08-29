@@ -28,13 +28,13 @@ export const DoublingPicker: React.FC<DoublingPickerProps> = (props) => {
         {CasinoRulesKeys.doubling}
       </Text>
 
-      <View style={{ backgroundColor: 'white', flex: 1, marginLeft: 8 }}>
+      <View style={{ flex: 1, marginLeft: 8 }}>
         <Picker
           selectedValue={String(props.casinoRules[CasinoRulesKeys.doubling])}
           style={{
-            backgroundColor: 'transparent',
+            backgroundColor: 'white',
             color: tableColor,
-            height: 35,
+            minHeight: 35,
             width: '100%',
           }}
           onValueChange={(newValue: string) => {
